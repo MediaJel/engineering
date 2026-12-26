@@ -200,6 +200,15 @@ h2 { margin-bottom: 15px; color: #202231; font-size: clamp(32px, 3.5vw, 46px); l
 .open-meta span { color: var(--green); font-size: 9px; }
 .open-meta span + span::before { content: "·"; margin-right: 8px; color: #8a93a3; }
 
+.measurement-section { border-top: 1px solid var(--line); background: #ffffff; }
+.measurement-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.measurement-card { padding: 30px; border: 1px solid rgba(27,27,39,.09); border-radius: 16px; background: linear-gradient(145deg, #ffffff, #f0f1f7); box-shadow: 0 12px 30px rgba(33,37,63,.06); }
+.measurement-card.optional { border-color: rgba(114,64,233,.16); background: linear-gradient(135deg, rgba(0,186,255,.08), rgba(114,64,233,.09)), #f5f6fa; }
+.measurement-label { margin-bottom: 18px; color: var(--violet); font-family: "Jost", sans-serif; font-size: 10px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; }
+.measurement-card h3 { margin-bottom: 12px; color: #252737; font-size: 28px; line-height: 1.15; text-transform: uppercase; }
+.measurement-card > p:not(.measurement-label) { color: var(--muted); font-size: 14px; }
+.measurement-card .feature-list { margin-bottom: 24px; }
+
 .technical-section { border-top: 1px solid var(--line); background: #ffffff; }
 .library-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
 .library-list > a { display: grid; grid-template-columns: 34px 1fr auto; align-items: center; gap: 15px; padding: 20px; border: 1px solid rgba(27,27,39,.09); border-radius: 12px; background: #f5f6fa; }
@@ -331,7 +340,7 @@ pre { overflow-x: auto; padding: 20px; border: 1px solid #232a3c; border-radius:
   .datajel-flow .arrow { transform: rotate(90deg); text-align: center; }
   .lifecycle-grid { grid-template-columns: 1fr; }
   .article-card { min-height: 300px; }
-  .library-list { grid-template-columns: 1fr; }
+  .library-list, .measurement-grid { grid-template-columns: 1fr; }
   .open-card p { min-height: 0; }
   .cta-section { padding: 35px 0 62px; }
   .cta-panel { padding: 42px 20px; }
