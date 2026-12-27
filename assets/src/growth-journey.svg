@@ -1,6 +1,6 @@
 <svg id="growth-journey" class="motion-art" viewBox="0 0 640 600" role="img" aria-labelledby="journey-title journey-desc">
   <title id="journey-title">From signal to clarity</title>
-  <desc id="journey-desc">A customer objective enters a layered MediaJel environment. Audience signals converge, channels coordinate, a specialist opens a compliance gate, and the journey resolves into customer evidence and a clear next step.</desc>
+  <desc id="journey-desc">A regulated-brand objective enters a layered MediaJel environment. Customer emails become hashes, past visitors return, and geo and data-science audiences form. Channels coordinate, a specialist opens a compliance gate, and the journey resolves into customer evidence and a clear next step.</desc>
   <defs>
     <radialGradient id="scene-bg" cx="50%" cy="42%" r="75%"><stop stop-color="#f8fbff"/><stop offset=".55" stop-color="#eef2f8"/><stop offset="1" stop-color="#e3eaf4"/></radialGradient>
     <radialGradient id="scene-cyan" cx="50%" cy="50%" r="50%"><stop stop-color="#00baff" stop-opacity=".16"/><stop offset="1" stop-color="#00baff" stop-opacity="0"/></radialGradient>
@@ -92,6 +92,31 @@
         <text x="54" y="524" class="scene-strong">Evidence you can act on.</text>
       </g>
 
+      <g class="audience-feature" filter="url(#scene-shadow)">
+        <rect x="60" y="155" width="520" height="310" rx="18" fill="#ffffff" stroke="#d6deed"/>
+        <text x="84" y="184" class="scene-overline">01 / FIND THE RIGHT PEOPLE</text>
+        <text x="84" y="209" class="scene-title">Three ways to build your audience.</text>
+        <g class="feature-row row-list">
+          <rect x="82" y="224" width="476" height="62" rx="11" fill="#f4f7fb"/>
+          <g class="email-at"><rect x="96" y="238" width="27" height="27" rx="7" fill="#e8f8ff"/><text x="109" y="257" text-anchor="middle" class="scene-strong">@</text></g>
+          <path d="M129 251h19" stroke="#00baff" stroke-width="2" stroke-linecap="round"/><path d="m144 247 5 4-5 4" fill="none" stroke="#00baff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <g class="email-hash"><rect x="151" y="238" width="27" height="27" rx="7" fill="#f0ebff"/><text x="164" y="257" text-anchor="middle" class="scene-strong">#</text></g>
+          <text x="194" y="246" class="scene-strong">Your customer list</text><text x="194" y="268" class="scene-small">Hashed emails for existing + lapsed customers.</text>
+        </g>
+        <g class="feature-row row-visitors">
+          <rect x="82" y="298" width="476" height="62" rx="11" fill="#f4f7fb"/>
+          <rect x="96" y="313" width="48" height="33" rx="6" fill="#e8f8ff" stroke="#00baff" stroke-opacity=".35"/><path d="M96 321h48" stroke="#00baff" stroke-opacity=".35"/><circle cx="103" cy="317" r="1.5" fill="#00baff"/><path d="M104 331h24" stroke="#00baff" stroke-width="2" stroke-linecap="round"/>
+          <path class="return-path" d="M157 322c18-14 31 4 16 15-8 6-19 3-21-5" fill="none" stroke="#7240e9" stroke-width="2.5" stroke-linecap="round"/><path class="return-path" d="m150 327 2 7 7-2" fill="none" stroke="#7240e9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="194" y="320" class="scene-strong">Your website visitors</text><text x="194" y="342" class="scene-small">Reconnect with people who showed interest.</text>
+        </g>
+        <g class="feature-row row-new">
+          <rect x="82" y="372" width="476" height="62" rx="11" fill="#f4f7fb"/>
+          <g class="geo-pins"><path d="M108 386c-6 0-10 4-10 10 0 8 10 17 10 17s10-9 10-17c0-6-4-10-10-10Z" fill="#00baff"/><circle cx="108" cy="396" r="3" fill="#fff"/><path d="M135 391c-5 0-8 3-8 8 0 6 8 13 8 13s8-7 8-13c0-5-3-8-8-8Z" fill="#7240e9"/><circle cx="135" cy="399" r="2.5" fill="#fff"/><circle cx="158" cy="394" r="5" fill="#ffbf06"/><circle cx="164" cy="408" r="4" fill="#5eead4"/></g>
+          <text x="194" y="394" class="scene-strong">New customers</text><text x="194" y="416" class="scene-small">Cannabis-ready or curated around your locations + goals.</text>
+        </g>
+        <g class="feature-summary"><text x="320" y="453" text-anchor="middle" class="scene-strong">Existing. Returning. New.</text></g>
+      </g>
+
       <g class="lens-system">
         <circle cx="320" cy="302" r="61" fill="#00baff" fill-opacity=".045" stroke="#67e8f9" stroke-opacity=".2"/>
         <circle cx="320" cy="302" r="47" fill="#0d1b30" fill-opacity=".88" stroke="url(#scene-path)" stroke-width="2" filter="url(#scene-glow)"/>
@@ -102,26 +127,26 @@
       <g class="travel-signal" filter="url(#scene-glow)"><circle r="7" fill="#7240e9"/><circle r="13" fill="none" stroke="#7240e9" stroke-opacity=".4"/></g>
 
       <g class="clear-step" filter="url(#scene-shadow)"><rect x="205" y="552" width="230" height="33" rx="10" fill="#eaf9ff"/><circle cx="224" cy="568" r="8" fill="#17a673"/><path d="m220 568 3 3 5-6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="241" y="573" class="scene-final-text">A clear next step.</text></g>
-      <g class="celebration-rings" aria-hidden="true"><circle class="celebration-ring ring-1" cx="320" cy="568" r="25" stroke="#00baff"/><circle class="celebration-ring ring-2" cx="320" cy="568" r="25" stroke="#7240e9"/><circle class="celebration-ring ring-3" cx="320" cy="568" r="25" stroke="#ffbf06"/></g>
+      <g class="celebration-rings" aria-hidden="true"><circle class="celebration-ring ring-1" cx="320" cy="302" r="25" stroke="#00baff"/><circle class="celebration-ring ring-2" cx="320" cy="302" r="25" stroke="#7240e9"/><circle class="celebration-ring ring-3" cx="320" cy="302" r="25" stroke="#ffbf06"/></g>
       <g class="confetti" aria-hidden="true">
-        <rect class="confetti-piece" style="--x:95px;--y:535px;--r:-25deg;--delay:5.75s" x="-3" y="-7" width="6" height="14" rx="3" fill="#00baff"/>
-        <circle class="confetti-piece" style="--x:120px;--y:475px;--delay:5.82s" r="5" fill="#7240e9"/>
-        <rect class="confetti-piece" style="--x:155px;--y:505px;--r:32deg;--delay:5.88s" x="-3" y="-7" width="6" height="14" rx="3" fill="#ffbf06"/>
-        <circle class="confetti-piece" style="--x:180px;--y:455px;--delay:5.94s" r="5" fill="#5eead4"/>
-        <rect class="confetti-piece" style="--x:205px;--y:530px;--r:18deg;--delay:6s" x="-3" y="-7" width="6" height="14" rx="3" fill="#7240e9"/>
-        <circle class="confetti-piece" style="--x:230px;--y:480px;--delay:6.06s" r="5" fill="#00baff"/>
-        <rect class="confetti-piece" style="--x:255px;--y:545px;--r:-38deg;--delay:6.12s" x="-3" y="-7" width="6" height="14" rx="3" fill="#5eead4"/>
-        <circle class="confetti-piece" style="--x:285px;--y:490px;--delay:6.18s" r="5" fill="#ffbf06"/>
-        <rect class="confetti-piece" style="--x:315px;--y:535px;--r:27deg;--delay:6.24s" x="-3" y="-7" width="6" height="14" rx="3" fill="#00baff"/>
-        <circle class="confetti-piece" style="--x:345px;--y:485px;--delay:6.3s" r="5" fill="#7240e9"/>
-        <rect class="confetti-piece" style="--x:375px;--y:540px;--r:-18deg;--delay:6.36s" x="-3" y="-7" width="6" height="14" rx="3" fill="#ffbf06"/>
-        <circle class="confetti-piece" style="--x:405px;--y:465px;--delay:6.42s" r="5" fill="#5eead4"/>
-        <rect class="confetti-piece" style="--x:435px;--y:525px;--r:40deg;--delay:6.48s" x="-3" y="-7" width="6" height="14" rx="3" fill="#7240e9"/>
-        <circle class="confetti-piece" style="--x:465px;--y:480px;--delay:6.54s" r="5" fill="#00baff"/>
-        <rect class="confetti-piece" style="--x:495px;--y:535px;--r:-32deg;--delay:6.6s" x="-3" y="-7" width="6" height="14" rx="3" fill="#5eead4"/>
-        <circle class="confetti-piece" style="--x:525px;--y:470px;--delay:6.66s" r="5" fill="#ffbf06"/>
-        <rect class="confetti-piece" style="--x:550px;--y:515px;--r:22deg;--delay:6.72s" x="-3" y="-7" width="6" height="14" rx="3" fill="#00baff"/>
-        <circle class="confetti-piece" style="--x:570px;--y:450px;--delay:6.78s" r="5" fill="#7240e9"/>
+        <rect class="confetti-piece" style="--x:60px;--y:160px;--r:-25deg;--delay:5.75s" x="-3" y="-7" width="6" height="14" rx="3" fill="#00baff"/>
+        <circle class="confetti-piece" style="--x:90px;--y:270px;--delay:5.82s" r="5" fill="#7240e9"/>
+        <rect class="confetti-piece" style="--x:70px;--y:420px;--r:32deg;--delay:5.88s" x="-3" y="-7" width="6" height="14" rx="3" fill="#ffbf06"/>
+        <circle class="confetti-piece" style="--x:120px;--y:510px;--delay:5.94s" r="5" fill="#5eead4"/>
+        <rect class="confetti-piece" style="--x:165px;--y:150px;--r:18deg;--delay:6s" x="-3" y="-7" width="6" height="14" rx="3" fill="#7240e9"/>
+        <circle class="confetti-piece" style="--x:190px;--y:260px;--delay:6.06s" r="5" fill="#00baff"/>
+        <rect class="confetti-piece" style="--x:150px;--y:390px;--r:-38deg;--delay:6.12s" x="-3" y="-7" width="6" height="14" rx="3" fill="#5eead4"/>
+        <circle class="confetti-piece" style="--x:220px;--y:520px;--delay:6.18s" r="5" fill="#ffbf06"/>
+        <rect class="confetti-piece" style="--x:260px;--y:160px;--r:27deg;--delay:6.24s" x="-3" y="-7" width="6" height="14" rx="3" fill="#00baff"/>
+        <circle class="confetti-piece" style="--x:285px;--y:250px;--delay:6.3s" r="5" fill="#7240e9"/>
+        <rect class="confetti-piece" style="--x:250px;--y:420px;--r:-18deg;--delay:6.36s" x="-3" y="-7" width="6" height="14" rx="3" fill="#ffbf06"/>
+        <circle class="confetti-piece" style="--x:320px;--y:520px;--delay:6.42s" r="5" fill="#5eead4"/>
+        <rect class="confetti-piece" style="--x:360px;--y:155px;--r:40deg;--delay:6.48s" x="-3" y="-7" width="6" height="14" rx="3" fill="#7240e9"/>
+        <circle class="confetti-piece" style="--x:390px;--y:260px;--delay:6.54s" r="5" fill="#00baff"/>
+        <rect class="confetti-piece" style="--x:420px;--y:420px;--r:-32deg;--delay:6.6s" x="-3" y="-7" width="6" height="14" rx="3" fill="#5eead4"/>
+        <circle class="confetti-piece" style="--x:470px;--y:510px;--delay:6.66s" r="5" fill="#ffbf06"/>
+        <rect class="confetti-piece" style="--x:510px;--y:170px;--r:22deg;--delay:6.72s" x="-3" y="-7" width="6" height="14" rx="3" fill="#00baff"/>
+        <circle class="confetti-piece" style="--x:550px;--y:280px;--delay:6.78s" r="5" fill="#7240e9"/>
       </g>
     </g>
   </g>

@@ -16,43 +16,65 @@
 .depth-front { transform: translate(var(--front-x,0px),var(--front-y,0px)); pointer-events: none; }
 .scene-camera { transform-origin: 320px 302px; }
 .travel-signal { transform: translate(160px,450px); }
-.gate-amber { opacity: 0; }
+.gate-amber, .audience-feature { opacity: 0; }
 .confetti-piece { opacity: .9; transform: translate(var(--x),var(--y)) rotate(var(--r,0deg)); transform-origin: center; }
-.celebration-ring { opacity: 0; fill: none; stroke-width: 3; transform-origin: 320px 568px; }
+.celebration-ring { opacity: 0; fill: none; stroke-width: 3; transform-origin: 320px 302px; }
 
-.is-playing .scene-camera { animation: camera-settle 7s ease both; }
+.is-playing .scene-camera { animation: camera-settle 20s ease both; }
 .is-playing .hero-goal { animation: scene-rise .65s ease both; }
-.is-playing .hero-audience { animation: scene-rise .65s .65s ease both; }
-.is-playing .hero-campaign { animation: scene-rise .65s 1.25s ease both; }
-.is-playing .hero-compliance { animation: scene-rise .65s 2.05s ease both; }
-.is-playing .hero-outcome { animation: scene-rise .65s 3s ease both; }
+.is-playing .audience-feature { animation: audience-feature-sequence 20s ease both; }
+.is-playing .row-list { animation: scene-rise .6s 1.1s ease both; }
+.is-playing .row-visitors { animation: scene-rise .6s 3.1s ease both; }
+.is-playing .row-new { animation: scene-rise .6s 5.1s ease both; }
+.is-playing .feature-summary { animation: scene-rise .6s 7s ease both; }
+.is-playing .email-at { animation: email-out 2.5s 1.4s ease both; }
+.is-playing .email-hash { animation: email-in 2.5s 1.4s ease both; }
+.is-playing .return-path { stroke-dasharray: 90; stroke-dashoffset: 90; animation: hero-draw 1.2s 3.5s ease forwards; }
+.is-playing .geo-pins { animation: scene-rise .7s 5.4s ease both; }
+.is-playing .hero-audience { animation: scene-rise .65s 8.2s ease both; }
+.is-playing .hero-campaign { animation: scene-rise .65s 9.5s ease both; }
+.is-playing .hero-compliance { animation: scene-rise .65s 12s ease both; }
+.is-playing .hero-outcome { animation: scene-rise .65s 15s ease both; }
 .is-playing .fragment { animation: fragment-settle 2s ease both; }
-.is-playing .signal-dot { animation: signal-form .8s ease both; }
-.is-playing .signal-dot:nth-child(2) { animation-delay: .2s; }
-.is-playing .signal-dot:nth-child(3) { animation-delay: .4s; }
-.is-playing .signal-dot:nth-child(4) { animation-delay: .6s; }
-.is-playing .channel-tile { animation: scene-rise .5s ease both; }
-.is-playing .channel-tile:nth-child(2) { animation-delay: .2s; }
-.is-playing .channel-tile:nth-child(3) { animation-delay: .4s; }
-.is-playing .hero-path { stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: hero-draw 4s .7s ease forwards; }
-.is-playing .lens-system { transform-origin: 320px 302px; animation: lens-journey 7s ease both; }
-.is-playing .travel-signal { animation: signal-travel 7s ease both; }
-.is-playing .gate-amber { animation: amber-review 7s ease both; }
-.is-playing .gate-clear { animation: clear-review 7s ease both; }
-.is-playing .reviewer-check { animation: scene-rise .6s 3.3s ease both; }
-.is-playing .hero-compliance > .scene-strong { animation: review-title 7s ease both; }
-.is-playing .outcome-line { stroke-dasharray: 230; stroke-dashoffset: 230; animation: hero-draw 1.2s 4.3s ease forwards; }
-.is-playing .clear-step { animation: scene-rise .65s 5.8s ease both; }
-.is-playing .confetti-piece { animation: confetti-pop 1.2s var(--delay,5.75s) cubic-bezier(.2,.75,.25,1) both; }
-.is-playing .celebration-ring { animation: ring-pop 1.15s 5.65s ease-out both; }
-.is-playing .celebration-ring.ring-2 { animation-delay: 5.82s; }
-.is-playing .celebration-ring.ring-3 { animation-delay: 5.99s; }
-.is-playing .foreground-flare { stroke-dasharray: 700; stroke-dashoffset: 700; animation: hero-draw 2.4s 3.8s ease forwards; }
+.is-playing .signal-dot { animation: signal-form .8s 8.2s ease both; }
+.is-playing .signal-dot:nth-child(2) { animation-delay: 8.4s; }
+.is-playing .signal-dot:nth-child(3) { animation-delay: 8.6s; }
+.is-playing .signal-dot:nth-child(4) { animation-delay: 8.8s; }
+.is-playing .channel-tile { animation: scene-rise .5s 9.7s ease both; }
+.is-playing .channel-tile:nth-child(2) { animation-delay: 9.9s; }
+.is-playing .channel-tile:nth-child(3) { animation-delay: 10.1s; }
+.is-playing .hero-path { stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: hero-draw 8s 8s ease forwards; }
+.is-playing .lens-system { transform-origin: 320px 302px; animation: lens-journey 20s ease both; }
+.is-playing .travel-signal { animation: signal-travel 20s ease both; }
+.is-playing .gate-amber { animation: amber-review 20s ease both; }
+.is-playing .gate-clear { animation: clear-review 20s ease both; }
+.is-playing .reviewer-check { animation: scene-rise .6s 12.8s ease both; }
+.is-playing .hero-compliance > .scene-strong { animation: review-title 20s ease both; }
+.is-playing .outcome-line { stroke-dasharray: 230; stroke-dashoffset: 230; animation: hero-draw 1.2s 16s ease forwards; }
+.is-playing .clear-step { animation: scene-rise .65s 18s ease both; }
+.is-playing .confetti-piece { animation: confetti-pop 1.2s calc(var(--delay) + 12.5s) cubic-bezier(.2,.75,.25,1) both; }
+.is-playing .celebration-ring { animation: ring-pop 1.15s 18.1s ease-out both; }
+.is-playing .celebration-ring.ring-2 { animation-delay: 18.27s; }
+.is-playing .celebration-ring.ring-3 { animation-delay: 18.44s; }
+.is-playing .foreground-flare { stroke-dasharray: 700; stroke-dashoffset: 700; animation: hero-draw 2.4s 16s ease forwards; }
 
 @keyframes scene-rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes signal-form { from { opacity: 0; transform: translate(var(--dx,0),var(--dy,0)); } to { opacity: 1; transform: translate(0,0); } }
 @keyframes fragment-settle { from { opacity: 0; transform: translate(var(--dx,0),var(--dy,0)); } to { opacity: .55; transform: translate(0,0); } }
 @keyframes hero-draw { to { stroke-dashoffset: 0; } }
+@keyframes audience-feature-sequence {
+  0%,2% { opacity: 0; }
+  6%,40% { opacity: 1; }
+  46%,100% { opacity: 0; }
+}
+@keyframes email-out {
+  0%,40% { opacity: 1; }
+  70%,100% { opacity: 0; }
+}
+@keyframes email-in {
+  0%,35% { opacity: 0; }
+  65%,100% { opacity: 1; }
+}
 @keyframes camera-settle {
   0% { transform: scale(1.045); }
   20% { transform: scale(1); }
@@ -62,40 +84,39 @@
 }
 @keyframes lens-journey {
   0% { opacity: 0; transform: scale(.7); }
-  10%,20% { opacity: 1; transform: translate(0,0) scale(1); }
-  32% { transform: translate(-85px,-55px) scale(.8); }
-  45% { transform: translate(85px,-55px) scale(.8); }
-  58% { transform: translate(85px,80px) scale(.85); }
+  5% { opacity: 1; transform: translate(0,0) scale(1); }
+  10%,38% { transform: translate(190px,-160px) scale(.75); }
+  48% { transform: translate(85px,-55px) scale(.8); }
+  60% { transform: translate(85px,80px) scale(.85); }
   68% { transform: translate(85px,80px) scale(1.06); }
   82% { transform: translate(-85px,80px) scale(.8); }
   100% { opacity: 1; transform: translate(0,0) scale(1); }
 }
 @keyframes signal-travel {
-  0% { opacity: 0; transform: translate(320px,138px); }
-  8% { opacity: 1; transform: translate(320px,138px); }
-  18% { transform: translate(160px,178px); }
-  30% { transform: translate(279px,248px); }
-  40% { transform: translate(483px,248px); }
-  50% { transform: translate(483px,346px); }
-  62% { transform: translate(361px,435px); }
-  76% { transform: translate(279px,435px); }
+  0%,38% { opacity: 0; transform: translate(320px,138px); }
+  42% { opacity: 1; transform: translate(320px,138px); }
+  48% { transform: translate(279px,248px); }
+  55% { transform: translate(483px,248px); }
+  63% { transform: translate(483px,346px); }
+  70% { transform: translate(361px,435px); }
+  80% { transform: translate(279px,435px); }
   90%,100% { opacity: 1; transform: translate(160px,450px); }
 }
 @keyframes amber-review {
-  0%,42% { opacity: 0; }
-  50%,62% { opacity: 1; }
-  72%,100% { opacity: 0; }
+  0%,57% { opacity: 0; }
+  62%,69% { opacity: 1; }
+  76%,100% { opacity: 0; }
 }
 @keyframes clear-review {
-  0%,58% { opacity: 0; }
-  70%,100% { opacity: 1; }
+  0%,66% { opacity: 0; }
+  75%,100% { opacity: 1; }
 }
 @keyframes review-title {
-  0%,55% { opacity: 0; }
-  70%,100% { opacity: 1; }
+  0%,65% { opacity: 0; }
+  75%,100% { opacity: 1; }
 }
 @keyframes confetti-pop {
-  0% { opacity: 0; transform: translate(320px,568px) scale(.2) rotate(0deg); }
+  0% { opacity: 0; transform: translate(320px,302px) scale(.2) rotate(0deg); }
   30% { opacity: 1; }
   100% { opacity: .9; transform: translate(var(--x),var(--y)) rotate(var(--r,0deg)) scale(1); }
 }
