@@ -286,6 +286,8 @@ pre { overflow-x: auto; padding: 20px; border: 1px solid #232a3c; border-radius:
 .article-next p { margin: 0; color: #788294; font-size: 12px; }
 
 @media (max-width: 1050px) {
+  .header-inner { gap: 20px; }
+  .header-cta { margin-left: 0; }
   .site-nav { gap: 17px; }
   .site-nav a { font-size: 12px; }
   .hero { grid-template-columns: 1fr; gap: 48px; padding-top: 70px; }
